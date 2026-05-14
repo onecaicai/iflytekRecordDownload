@@ -1,0 +1,17 @@
+.DS_Store
+files/.venv/
+files/iflytek_config.json
+files/__pycache__/
+__pycache__/
+*.pyc
+*.log
+*.err
+
+# Local recorder data and historical capture artifacts.
+archive/
+audio-page-url-list.txt
+audio-download-urls-*.txt
+page-json-*/
+wav-*/
+正文-from-json-*/
+正文提取-*.md
